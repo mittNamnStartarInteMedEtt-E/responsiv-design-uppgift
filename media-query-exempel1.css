@@ -1,0 +1,56 @@
+/* BASE (mobile) */
+
+body {
+	padding: 0 16px;
+}
+
+img {
+	width: 100%;
+	height: auto;
+	display: block;
+}
+
+figure {
+	text-align: center;
+}
+
+.centered {
+	text-align: center;
+}
+
+@media (min-width: 600px) {
+	body {
+		padding: 0 32px;
+	}
+
+	.container {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 16px;
+	}
+
+	figure {
+		width: calc(50% - 16px);
+	}
+
+	img {
+		max-height: 300px;
+		object-fit: cover;
+	}
+}
+
+@media (min-width: 900px) {
+	body {
+		max-width: 900px;
+		margin: 0 auto;
+	}
+
+	figure {
+		width: calc(33% - 16px);
+	}
+
+	img {
+		max-height: 400px;
+	}
+}
